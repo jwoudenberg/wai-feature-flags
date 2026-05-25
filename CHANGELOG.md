@@ -1,3 +1,7 @@
+# 0.1.0.9
+
+- Support `aeson-2.3.x`.
+
 # 0.1.0.8
 
 - Support `warp-3.4.x`.
